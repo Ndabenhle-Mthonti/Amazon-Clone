@@ -1,0 +1,111 @@
+.orders {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+.orders_title {
+  font-size: 1.75rem;
+  font-weight: 400;
+  margin: 0 0 0.5rem;
+}
+
+.orders_subtitle {
+  color: #565959;
+  margin-bottom: 1.5rem;
+}
+
+.orders_message {
+  color: #565959;
+}
+
+.orders_error {
+  color: #b12704;
+  background: #fff5f5;
+  border: 1px solid #f5c6c6;
+  padding: 0.75rem;
+  border-radius: 4px;
+}
+
+.orders_linkButton {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+  border: 1px solid #a88734;
+  border-radius: 8px;
+  color: #111;
+  text-decoration: none;
+}
+
+.orders_inlineLink {
+  color: #007185;
+  text-decoration: none;
+}
+
+.orders_inlineLink:hover {
+  color: #c7511f;
+  text-decoration: underline;
+}
+
+.orders_list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.orders_card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.orders_cardHeader {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.orders_orderId {
+  font-weight: 700;
+  margin: 0;
+}
+
+.orders_date {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  color: #565959;
+}
+
+.orders_total {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.orders_total strong {
+  color: #b12704;
+}
+
+.orders_status {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: #067d62;
+  font-weight: 700;
+}
+
+.orders_address {
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+  color: #565959;
+}
+
+.orders_items {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}

@@ -1,17 +1,30 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+/**
+ * INDEX.JS – Entry point of the React app
+ * ---------------------------------------
+ * This file runs FIRST when the browser loads the site.
+ *
+ * Wrapper order (outside → inside):
+ *   BrowserRouter  → enables routes (/home, /checkout, /payment)
+ *   ShoppingState  → provides basket to whole app
+ *   App            → routes + auth + pages
+ */
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+import React from 'react'
+import ReactDOM from 'react-dom/client'
+import './index.css'
+import App from './App'
+import reportWebVitals from './reportWebVitals'
+import { BrowserRouter } from 'react-router-dom'
+import { ShoppingState } from './components/shopping/ShoppingState'
+
+const root = ReactDOM.createRoot(document.getElementById('root'))
+
 root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
+  <BrowserRouter>
+    <ShoppingState>
+      <App />
+    </ShoppingState>
+  </BrowserRouter>
+)
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
+reportWebVitals()

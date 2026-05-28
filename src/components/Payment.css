@@ -1,0 +1,225 @@
+.payment {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.payment_title {
+  font-size: 1.75rem;
+  font-weight: 400;
+  margin: 0 0 0.25rem;
+}
+
+.payment_subtitle {
+  color: #565959;
+  margin-bottom: 1.5rem;
+}
+
+.payment_signInHint {
+  margin: -0.75rem 0 1.25rem;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.9rem;
+  background: #f7fafa;
+  border: 1px solid #d5e9e9;
+  border-radius: 4px;
+  color: #565959;
+}
+
+.payment_signInHint a {
+  color: #007185;
+  text-decoration: none;
+}
+
+.payment_signInHint a:hover {
+  color: #c7511f;
+  text-decoration: underline;
+}
+
+.payment_layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.payment_form {
+  flex: 1;
+  min-width: 280px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.payment_form h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+/* Each block: delivery, billing, payment */
+.payment_section {
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+.payment_section:last-of-type {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.payment_sectionTitle {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0f1111;
+}
+
+.payment_sectionHint {
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  color: #565959;
+}
+
+.payment_checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+.payment_billingFields {
+  margin-top: 0.5rem;
+}
+
+/* Two inputs side by side on wider screens */
+.payment_row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.payment_rowItem {
+  flex: 1;
+  min-width: 140px;
+}
+
+.payment_label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin: 1rem 0 0.35rem;
+}
+
+.payment_form input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #a6a6a6;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.payment_form input:focus {
+  outline: none;
+  border-color: #e77600;
+  box-shadow: 0 0 3px 2px rgba(228, 121, 17, 0.4);
+}
+
+.payment_submitButton {
+  width: 100%;
+  margin-top: 1.25rem;
+  padding: 0.6rem;
+  border: 1px solid #a88734;
+  border-radius: 8px;
+  background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.payment_submitButton:hover {
+  background: linear-gradient(to bottom, #f5d78e, #eeb933);
+}
+
+.payment_submitButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Stripe CardElement container */
+.payment_cardElement {
+  padding: 0.75rem;
+  border: 1px solid #a6a6a6;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.payment_cardElement:focus-within {
+  border-color: #e77600;
+  box-shadow: 0 0 3px 2px rgba(228, 121, 17, 0.4);
+}
+
+.payment_error {
+  margin-top: 0.75rem;
+  padding: 0.5rem;
+  font-size: 0.9rem;
+  color: #b12704;
+  background: #fff5f5;
+  border: 1px solid #f5c6c6;
+  border-radius: 4px;
+}
+
+.payment_summary {
+  flex: 0 0 280px;
+  max-width: 100%;
+  background: #f3f3f3;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.payment_summary h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.payment_orderTotal {
+  font-size: 1.1rem;
+  margin: 0 0 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.payment_orderTotal strong {
+  color: #b12704;
+  font-size: 1.25rem;
+}
+
+.payment_list {
+  padding-left: 1.25rem;
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.payment_backLink {
+  color: #007185;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.payment_backLink:hover {
+  color: #c7511f;
+  text-decoration: underline;
+}
+
+.payment_linkButton {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+  border: 1px solid #a88734;
+  border-radius: 8px;
+  color: #111;
+  text-decoration: none;
+}
